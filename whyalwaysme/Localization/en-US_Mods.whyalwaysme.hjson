@@ -1,0 +1,23 @@
+Buffs: {
+	BerserkBuff: {
+		DisplayName: Berserk Buff
+		Description: Mods.whyalwaysme.Buffs.BerserkBuff.Description
+	}
+}
+
+Items: {
+	First: {
+		DisplayName: First
+		Tooltip: ""
+	}
+
+	FirstBlade: {
+		DisplayName: First Blade
+		Tooltip: ""
+	}
+}
+
+Projectiles: {
+	SplitMeteor.DisplayName: Split Meteor
+	TriMeteor.DisplayName: Tri Meteor
+}
